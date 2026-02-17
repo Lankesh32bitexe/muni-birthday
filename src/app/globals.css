@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  
+  /* Romantic Palette */
+  --romantic-50: #fdf2f8;
+  --romantic-100: #fce7f3;
+  --romantic-200: #fbcfe8;
+  --romantic-300: #f9a8d4;
+  --romantic-400: #f472b6;
+  --romantic-500: #ec4899;
+  --romantic-600: #db2777;
+  --romantic-700: #be185d;
+  --romantic-800: #9d174d;
+  --romantic-900: #831843;
+  --romantic-950: #500724;
+
+  --glass-100: rgba(255, 255, 255, 0.1);
+  --glass-200: rgba(255, 255, 255, 0.2);
+  --glass-300: rgba(255, 255, 255, 0.3);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-romantic-50: var(--romantic-50);
+  --color-romantic-100: var(--romantic-100);
+  --color-romantic-200: var(--romantic-200);
+  --color-romantic-300: var(--romantic-300);
+  --color-romantic-400: var(--romantic-400);
+  --color-romantic-500: var(--romantic-500);
+  --color-romantic-600: var(--romantic-600);
+  --color-romantic-700: var(--romantic-700);
+  --color-romantic-800: var(--romantic-800);
+  --color-romantic-900: var(--romantic-900);
+  --color-romantic-950: var(--romantic-950);
+
+  --color-glass-100: var(--glass-100);
+  --color-glass-200: var(--glass-200);
+  --color-glass-300: var(--glass-300);
+
+  --font-heading: "Great Vibes", cursive;
+  --font-subheading: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-spin-slow: spin 8s linear infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--romantic-950);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--romantic-600);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--romantic-500);
+}
